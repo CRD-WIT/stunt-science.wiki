@@ -10,5 +10,5 @@
 |:---|:---:|:---:|
 |In order for `{playerName} `to enter the tunnel on the other side of the platform where `{pronoun}` is in, `{pronoun}` must drive his motorcycle from a complete stand still to a speed of `{velocityFinal}`m/s, after `{timeGiven}` seconds. What should be `{pronoun}` **acceleration** in order to achieve the final velocity?|1|Easy|
 |`{playerName}` is initially speeding is motorcycle at `{velocityInitial}`m/s and must decelerate to a final velocity of `10 m/s` right before dropping the ledge so it could safely enter the tunnel across it. How long should `{pronoun}` apply brake if braking decelerates the motorcycle by `{deceleration}`m/s²?|2|Easy|``
-|`{playerName}` must park his motorcycle perfectly at the back of truck. If braking the motorcycle decelerates it by `{deceleration}`m/s, what should be its `initial velocity(Vi)` so it will come into complete stop after braking it for exactly {timeGiven} seconds?|
+|`{playerName}` must park his motorcycle perfectly at the back of truck. If braking the motorcycle decelerates it by `{deceleration}`m/s, what should be its `initial velocity(Vi)` so it will come into complete stop after braking it for exactly {timeGiven} seconds?|3|Easy|
 
